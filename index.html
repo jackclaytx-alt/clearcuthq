@@ -799,7 +799,7 @@ const SITE = {
   person: "Jack Clay",
   email: "hello@clearcuthq.org",
   phone: "737-288-5704",
-  formEndpoint: "",
+  formEndpoint: "https://formspree.io/f/xqpqovky",
   turnaround: "3 days",
   plans: [
     { id: "starter", name: "Starter", videos: 4, was: 200, price: 99, blurb: "For testing what works", points: ["4 short-form videos", "Hook, captions, music and SFX", "One revision round each", "Your own HQ for approvals"] },
@@ -1012,7 +1012,7 @@ $("#form").addEventListener("submit", async e => {
   if (SITE.formEndpoint) {
     btn.disabled = true; btn.lastChild.textContent = "Sending…";
     try {
-      const r = await fetch(SITE.formEndpoint, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(d) });
+      const r = await fetch(SITE.formEndpoint, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(Object.assign({ _subject: "Free video claim: " + d.name + (d.business ? " (" + d.business + ")" : "") }, d)) });
       if (!r.ok) throw new Error(r.status);
       doneView(true, d); return;
     } catch (err) {
