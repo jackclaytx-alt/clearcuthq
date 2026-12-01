@@ -6,10 +6,10 @@
 <style>:root{color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;padding:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%230c0b0c%27/%3E%3Ccircle cx=%2716%27 cy=%2716%27 r=%277%27 fill=%27%23e8232e%27/%3E%3C/svg%3E">
 <link rel="canonical" href="https://clearcuthq.org/">
-<meta property="og:type" content="website"><meta property="og:url" content="https://clearcuthq.org/"><meta property="og:title" content="Clearcut HQ: your first video is free"><meta property="og:description" content="Short-form edits for brands and creators, plus your own HQ. No payment, no contract, no watermark. Black Friday: 50% off."><meta property="og:image" content="https://clearcuthq.org/work/hero.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0c0b0c">
+<meta property="og:type" content="website"><meta property="og:url" content="https://clearcuthq.org/"><meta property="og:title" content="Clearcut HQ: your first video is free"><meta property="og:description" content="Short-form edits for brands and creators, plus your own HQ. No payment, no contract, no watermark. Christmas deal: 50% off through Dec 25."><meta property="og:image" content="https://clearcuthq.org/work/hero.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0c0b0c">
 <title>Clearcut HQ</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Short-form video editing for brands and creators. Your first video is free. Black Friday: 50% off. 4 videos for $99, 8 for $179.">
+<meta name="description" content="Short-form video editing for brands and creators. Your first video is free. Christmas deal: 50% off through Dec 25. 4 videos for $99, 8 for $179.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap">
@@ -583,7 +583,7 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
 </style>
 </head>
 <body>
-<a class="bf" href="#pricing" aria-label="Black Friday: 50% off. First video free. Go to pricing."><span class="bf-edge top" aria-hidden="true"></span><span class="bf-edge bot" aria-hidden="true"></span><span class="bf-glow" aria-hidden="true"></span>
+<a class="bf" href="#pricing" aria-label="Christmas deal: 50% off packs through December 25. First video free. Go to pricing."><span class="bf-edge top" aria-hidden="true"></span><span class="bf-edge bot" aria-hidden="true"></span><span class="bf-glow" aria-hidden="true"></span>
   <div class="track-x" aria-hidden="true">
     <div class="run" id="bfRun"></div><div class="run" id="bfRun2"></div>
   </div>
@@ -669,7 +669,7 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
         <div><span class="eyebrow">Pricing</span><h2 style="margin-top:12px">Simple packs</h2></div>
         <p>Start with a free video. When you like it, pick a pack. No contracts and no hourly billing.</p>
       </div>
-      <span class="bf-note"><b>🎉 BLACK FRIDAY</b>50% off both packs</span>
+      <span class="bf-note"><b>🎄 CHRISTMAS DEAL</b>50% off both packs through Dec 25</span>
       <div class="offer" style="margin:0 0 20px">
         <p><b>Step one is free.</b> We edit one short-form video from your content and set up your HQ. Keep it either way.</p>
         <button class="btn small" type="button" data-claim data-plan="free">Claim free video <span class="arrow" aria-hidden="true">→</span></button>
@@ -733,7 +733,7 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
 <footer><div class="wrap"><span id="footName"></span><span id="footTag">Fast edits. Fair prices. Always in touch.</span></div></footer>
 
 <div class="dock" id="dock" aria-hidden="true">
-  <div class="row"><small><b style="color:var(--text)">First video free</b><br>Black Friday: 50% off packs</small><button class="btn" type="button" data-claim tabindex="-1">Claim it</button></div>
+  <div class="row"><small><b style="color:var(--text)">First video free</b><br>Christmas deal: 50% off packs</small><button class="btn" type="button" data-claim tabindex="-1">Claim it</button></div>
 </div>
 
 <div class="scrim" id="scrim" hidden>
@@ -779,7 +779,7 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
       </ul>
       <button class="btn block" type="button" id="promoGo"><span class="dot" aria-hidden="true"></span>Claim my free video</button>
       <button class="promo-later" type="button" id="promoLater">Maybe later</button>
-      <p class="promo-bf">🎉 <b>Black Friday:</b> packs are 50% off after your free video.</p>
+      <p class="promo-bf">🎄 <b>Christmas deal:</b> packs are 50% off through Dec 25, after your free video.</p>
     </div>
   </div>
 </div>
@@ -835,7 +835,7 @@ const prettyPhone = (p => "(" + p.slice(0, 3) + ") " + p.slice(3, 6) + "-" + p.s
 /* Brand + contact */
 $("#footName").textContent = "© " + new Date().getFullYear() + " " + SITE.agency + " · " + SITE.person + " · " + prettyPhone;
 $$(".turn").forEach(e => e.textContent = SITE.turnaround);
-const bfUnit = '<span class="em">🎉</span><b>Black Friday</b><span class="em">🎉</span><b class="off">50% off</b><span class="em">🎉</span><b>First video free</b>';
+const bfUnit = '<span class="em">🎄</span><b>Christmas deal</b><span class="em">🎁</span><b class="off">50% off</b><span class="em">🎄</span><b>Ends Dec 25</b><span class="em">🎁</span><b>First video free</b>';
 const bfHtml = bfUnit + bfUnit + bfUnit + bfUnit;
 $("#bfRun").innerHTML = bfHtml; $("#bfRun2").innerHTML = bfHtml;
 $("#callRow").innerHTML = '<span class="lbl">Rather talk first? Call or text Jack.</span><span class="num">' + esc(prettyPhone) + '</span><a class="btn ghost small" href="' + telHref + '">Call</a><a class="btn ghost small" href="' + smsHref + '">Text</a><button class="btn ghost small" type="button" data-copy="' + esc(prettyPhone) + '">Copy number</button>';
