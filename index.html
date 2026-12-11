@@ -8,11 +8,11 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E303CEKNM2"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E303CEKNM2');</script>
 <link rel="canonical" href="https://clearcuthq.org/">
-<meta property="og:type" content="website"><meta property="og:url" content="https://clearcuthq.org/"><meta property="og:title" content="Clearcut HQ: your first video is free"><meta property="og:description" content="Short-form edits for brands and creators, plus your own HQ. No payment, no contract, no watermark. Christmas deal: 50% off through Dec 25."><meta property="og:image" content="https://clearcuthq.org/work/hero.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0c0b0c">
-<title>Clearcut HQ | Short-Form Video Editor for Reels, TikTok &amp; Shorts | Austin, TX</title>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Clearcut HQ", "alternateName": "Clearcut HQ, edits by Jack Clay", "description": "Short-form video editing for Reels, TikTok and YouTube Shorts. Your first video is free.", "url": "https://clearcuthq.org/", "email": "hello@clearcuthq.org", "telephone": "+1-737-288-5704", "founder": {"@type": "Person", "name": "Jack Clay"}, "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressRegion": "TX", "addressCountry": "US"}, "areaServed": [{"@type": "City", "name": "Austin, TX"}, {"@type": "City", "name": "Round Rock, TX"}, {"@type": "City", "name": "Georgetown, TX"}, {"@type": "City", "name": "Cedar Park, TX"}, {"@type": "City", "name": "Pflugerville, TX"}, {"@type": "Country", "name": "United States"}], "priceRange": "$0–$179", "sameAs": ["https://www.upwork.com/freelancers/~017871ec13d192f945"], "makesOffer": [{"@type": "Offer", "name": "Free first video", "price": "0", "priceCurrency": "USD", "description": "One short-form video edited free, plus your own HQ page."}, {"@type": "Offer", "name": "Starter pack: 4 short-form videos", "price": "99", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Growth pack: 8 short-form videos", "price": "179", "priceCurrency": "USD"}]}</script>
+<meta property="og:type" content="website"><meta property="og:url" content="https://clearcuthq.org/"><meta property="og:title" content="Clearcut HQ: video editing for agencies. First edit free."><meta property="og:description" content="White-label short-form and long-form edits for your agency's clients. Send one project, get it back in 3 days. No payment, no contract."><meta property="og:image" content="https://clearcuthq.org/work/hero.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0c0b0c">
+<title>Clearcut HQ | Video Editing for Agencies | Short-Form &amp; Long-Form</title>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Clearcut HQ", "alternateName": "Clearcut HQ, edits by Jack Clay", "description": "White-label video editing for agencies: short-form (Reels, TikTok, Shorts) and long-form YouTube edits for agency clients. First edit free.", "url": "https://clearcuthq.org/", "email": "hello@clearcuthq.org", "telephone": "+1-737-288-5704", "founder": {"@type": "Person", "name": "Jack Clay"}, "address": {"@type": "PostalAddress", "addressLocality": "Austin", "addressRegion": "TX", "addressCountry": "US"}, "areaServed": [{"@type": "City", "name": "Austin, TX"}, {"@type": "City", "name": "Round Rock, TX"}, {"@type": "City", "name": "Georgetown, TX"}, {"@type": "City", "name": "Cedar Park, TX"}, {"@type": "City", "name": "Pflugerville, TX"}, {"@type": "Country", "name": "United States"}], "priceRange": "$0–$179", "sameAs": ["https://www.upwork.com/freelancers/~017871ec13d192f945"], "makesOffer": [{"@type": "Offer", "name": "Free first video", "price": "0", "priceCurrency": "USD", "description": "One short-form video edited free, plus your own HQ page."}, {"@type": "Offer", "name": "Starter pack: 4 short-form videos", "price": "99", "priceCurrency": "USD"}, {"@type": "Offer", "name": "Growth pack: 8 short-form videos", "price": "179", "priceCurrency": "USD"}], "audience": {"@type": "BusinessAudience", "audienceType": "Marketing, social media and content agencies"}}</script>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Short-form video editing for brands, creators and local businesses in Austin, Round Rock, Georgetown and everywhere online. Your first video is free. Christmas deal: 50% off through Dec 25. 4 videos for $99, 8 for $179.">
+<meta name="description" content="White-label video editing for agencies: Reels, TikToks, Shorts and long-form YouTube for your clients, on deadline. Send one project and your first edit is free.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Geist:wght@400..700&family=Geist+Mono:wght@400..600&display=swap">
@@ -121,6 +121,11 @@ p { margin: 0; }
   font-size: clamp(54px, 9.6vw, 128px); font-stretch: 64%; font-weight: 900; text-transform: uppercase; line-height: .88; letter-spacing: -.005em;
 }
 .hero h1 .hl { color: var(--red); }
+.hero h1 .ch { opacity: 0; }
+.hero h1 .ch.in { opacity: 1; }
+.hero h1 .ch.cur { position: relative; }
+.hero h1 .ch.cur::after { content: ""; position: absolute; right: -.08em; top: .08em; bottom: .02em; width: .06em; background: var(--red); animation: caret .9s steps(1) infinite; }
+@keyframes caret { 50% { opacity: 0; } }
 .hero .lede { margin-top: 24px; font-size: clamp(17px, 1.6vw, 20px); color: var(--muted); max-width: 34ch; }
 .hero .lede strong { color: var(--text); font-weight: 600; }
 .hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
@@ -213,8 +218,11 @@ section { padding-block: clamp(56px, 8vw, 104px); border-top: 1px solid var(--li
 @media (max-width: 520px) { .included { grid-template-columns: minmax(0, 1fr); } }
 
 /* Pricing */
-.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 880px; }
+.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 980px) { .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } .plan.custom { grid-column: 1 / -1; } }
 @media (max-width: 680px) { .plans { grid-template-columns: minmax(0, 1fr); } }
+.plan .price b.custom-p { font-size: 56px; }
+.plan .was.note em { background: #2a2629; color: var(--muted); }
 .plan {
   position: relative; border: 1px solid var(--line); border-radius: 14px; padding: 28px; background: var(--panel);
   display: flex; flex-direction: column; gap: 20px; min-width: 0;
@@ -596,10 +604,10 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
   <div class="wrap">
     <a class="mark" href="#home" aria-label="Home"><span class="rec" aria-hidden="true"></span><b id="brandMark">Clearcut<i>HQ</i></b><small class="by" id="brandBy">edits by Jack Clay</small></a>
     <nav class="nav" aria-label="Main">
-      <a class="link" href="#hq">Your HQ</a>
-      <a class="link" href="#pricing">Pricing</a>
+      <a class="link" href="#why">Why us</a>
       <a class="link" href="#work">Work</a>
-      <button class="btn small" type="button" data-claim>Free video <span class="arrow" aria-hidden="true">→</span></button>
+      <a class="link" href="#pricing">Pricing</a>
+      <button class="btn small" type="button" data-claim>Free test edit <span class="arrow" aria-hidden="true">→</span></button>
     </nav>
   </div>
 </header>
@@ -608,15 +616,15 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
   <div class="hero">
     <div class="wrap">
       <div>
-        <span class="free-tag"><b>FREE</b>Your first short-form video costs nothing</span>
-        <h1 style="margin-top:18px">Your first edit is <span class="hl">on us.</span></h1>
-        <p class="lead">Reels, TikToks and Shorts for brands and creators. Fast turnaround, fair prices, and you'll always know where your video stands. <strong>See your own content edited before you pay a dollar.</strong></p>
+        <span class="free-tag"><b>FOR AGENCIES</b>Your first edit costs nothing</span>
+        <h1 style="margin-top:18px" id="heroH1" aria-label="Edits for agencies. First one's free.">Edits for agencies. <span class="hl">First one's free.</span></h1>
+        <p class="lead">Short-form and long-form edits for your clients, white-label and on deadline. One editor who learns each client's style, so you can take on more work without hiring. <strong>Send one client project and judge the edit before you pay a dollar.</strong></p>
         <div class="ctas">
-          <button class="btn" type="button" data-claim><span class="dot" aria-hidden="true"></span>Claim your free video</button>
+          <button class="btn" type="button" data-claim><span class="dot" aria-hidden="true"></span>Get a free test edit</button>
           <a class="btn ghost" href="#work">See the work <span class="arrow" aria-hidden="true">↓</span></a>
         </div>
-        <p class="micro">Takes 2 minutes. No payment, no contract.</p>
-        <div class="proof"><span>No card needed</span><span>No watermark</span><span>Replies within hours</span></div>
+        <p class="micro">Takes 2 minutes. No payment, no contract, no watermark.</p>
+        <div class="proof"><span>White-label</span><span>Short &amp; long form</span><span>3-day turnaround</span></div>
       </div>
       <div class="monitor-col">
         <div class="monitor">
@@ -636,12 +644,12 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
     </div>
   </div>
 
-  <div class="trust" aria-label="What you're risking">
+  <div class="trust" id="why" aria-label="Why agencies work with Clearcut">
     <div class="wrap">
-      <div class="t"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/><path d="M4 4l16 16"/></svg><div><b>No card</b><span>The free video needs your contact info, nothing else.</span></div></div>
-      <div class="t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13l4 4M14 13l-4 4"/></svg><div><b>No contract</b><span>Buy a pack when you're ready. Stop anytime.</span></div></div>
-      <div class="t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Yours to keep</b><span>No watermark. Post it everywhere, even if you never buy.</span></div></div>
-      <div class="t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><b>Call or text Jack</b><span>A real person, not a ticket queue.</span></div></div>
+      <div class="t"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h3"/><path d="M4 4l16 16"/></svg><div><b>White-label</b><span>Your brand on every deliverable. Your clients never see us.</span></div></div>
+      <div class="t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13l4 4M14 13l-4 4"/></svg><div><b>Short &amp; long form</b><span>Reels, TikToks, Shorts, ads and full YouTube edits.</span></div></div>
+      <div class="t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>On deadline</b><span>3-day turnaround. Busy week? Priority slots on bigger plans.</span></div></div>
+      <div class="t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><b>One point of contact</b><span>Call or text Jack directly. No ticket queue.</span></div></div>
     </div>
   </div>
 
@@ -649,19 +657,19 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
     <div class="wrap hq">
       <div class="rv">
         <span class="eyebrow">Included free</span>
-        <h2 style="margin-top:12px">Your own HQ</h2>
-        <p style="color:var(--muted);margin-top:14px;max-width:46ch">Every client gets a private page built around their brand. Your free video lands there first, so you see exactly how working together feels before you spend anything.</p>
+        <h2 style="margin-top:12px">Your agency HQ</h2>
+        <p style="color:var(--muted);margin-top:14px;max-width:46ch">One private page for every project you send. Your free test edit lands there first, so you see exactly how working together feels before you spend anything.</p>
         <ul class="hq-list">
-          <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Approve in one tap</b><span>Watch the cut and hit Looks good, or mark the exact second you want changed.</span></div></li>
-          <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></svg></span><div><b>Free research and ideas</b><span>Ask for trend research, video ideas or scripts. Tap a button and it's handled.</span></div></li>
-          <li><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>A calendar you can see</b><span>What's being edited, what's ready and when it posts.</span></div></li>
-          <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><div><b>Message Jack anytime</b><span>One button, straight to the person editing your videos.</span></div></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><div><b>Approve in one tap</b><span>Watch the cut, hit Looks good, or mark the exact second that needs a change.</span></div></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5"/></svg></span><div><b>Every client in one place</b><span>Each client's videos, brand notes and revisions stay organized.</span></div></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>See every deadline</b><span>What's being edited, what's ready and when it's due.</span></div></li>
+          <li><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></span><div><b>Message Jack anytime</b><span>One button, straight to the person editing your clients' videos.</span></div></li>
         </ul>
-        <div style="margin-top:28px"><button class="btn" type="button" data-claim><span class="dot" aria-hidden="true"></span>Get my HQ and free video</button></div>
+        <div style="margin-top:28px"><button class="btn" type="button" data-claim><span class="dot" aria-hidden="true"></span>Get my HQ and free test edit</button></div>
       </div>
       <figure class="hqvid">
         <div class="frame"><video id="tourVid" src="work/hq-tour.mp4" poster="work/hq-tour.jpg" muted loop playsinline preload="metadata" aria-label="Walkthrough: open the Claude app, see two new videos from Jack, tap Looks good on one, tap Needs a tweak on the other and type the change, then it's submitted to Jack."></video></div>
-        <figcaption>30-second tour of your HQ</figcaption>
+        <figcaption>30-second tour of the HQ</figcaption>
       </figure>
     </div>
   </section>
@@ -669,17 +677,17 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
   <section id="pricing">
     <div class="wrap">
       <div class="sec-head rv">
-        <div><span class="eyebrow">Pricing</span><h2 style="margin-top:12px">Simple packs</h2></div>
-        <p>Start with a free video. When you like it, pick a pack. No contracts and no hourly billing.</p>
+        <div><span class="eyebrow">Pricing</span><h2 style="margin-top:12px">Simple pricing</h2></div>
+        <p>Start with a free test edit. Then pick a pack per client, or set a monthly volume across clients. No contracts, no hourly billing.</p>
       </div>
       <span class="bf-note"><b>🎄 CHRISTMAS DEAL</b>50% off both packs through Dec 25</span>
       <div class="offer" style="margin:0 0 20px">
-        <p><b>Step one is free.</b> We edit one short-form video from your content and set up your HQ. Keep it either way.</p>
-        <button class="btn small" type="button" data-claim data-plan="free">Claim free video <span class="arrow" aria-hidden="true">→</span></button>
+        <p><b>Step one is free.</b> Send one client project. We edit it and set up your HQ. Keep the video either way.</p>
+        <button class="btn small" type="button" data-claim data-plan="free">Get a free test edit <span class="arrow" aria-hidden="true">→</span></button>
       </div>
       <div class="plans" id="plans"></div>
       <div class="quotes" id="quotes" hidden><span class="eyebrow">From clients</span><div class="qgrid" id="qgrid"></div></div>
-      <div class="longform rv"><span><b>Need long-form YouTube edits?</b> Quoted per project. The free video is for short-form only.</span><span id="lfCall"></span></div>
+      <div class="longform rv"><span><b>Long-form YouTube, podcasts or interviews?</b> Quoted per project or rolled into a monthly plan. The free test edit is one short-form video.</span><span id="lfCall"></span></div>
     </div>
   </section>
 
@@ -687,9 +695,9 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
     <div class="wrap">
       <div class="sec-head rv"><div><span class="eyebrow">Process</span><h2 style="margin-top:12px">How it works</h2></div></div>
       <div class="steps">
-        <div class="step rv"><span class="tc">STEP 1</span><div class="rule"></div><h3>Claim it</h3><p>Two-minute form: your name, contact info and where your content lives.</p></div>
-        <div class="step rv"><span class="tc">STEP 2</span><div class="rule"></div><h3>Get your HQ</h3><p>Your page goes live with your free video inside, delivered in <span class="turn">3 days</span>.</p></div>
-        <div class="step rv"><span class="tc">STEP 3</span><div class="rule"></div><h3>Approve or tweak</h3><p>Love it? Post it and pick a pack. Want changes? Mark the second and send.</p></div>
+        <div class="step rv"><span class="tc">STEP 1</span><div class="rule"></div><h3>Send a test project</h3><p>Two-minute form, then share one client's footage and brand notes.</p></div>
+        <div class="step rv"><span class="tc">STEP 2</span><div class="rule"></div><h3>Get it back white-label</h3><p>Your HQ goes live with the edit inside in <span class="turn">3 days</span>, ready to hand to your client.</p></div>
+        <div class="step rv"><span class="tc">STEP 3</span><div class="rule"></div><h3>Scale up</h3><p>Love it? Add clients and pick a plan. Want changes? Mark the second and send.</p></div>
       </div>
     </div>
   </section>
@@ -698,7 +706,7 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
     <div class="wrap">
       <div class="sec-head rv">
         <div><span class="eyebrow">Selected work</span><h2 style="margin-top:12px">Recent cuts</h2></div>
-        <p>Product ads, explainers, podcasts and gaming. All vertical, captioned and mixed for phone speakers.</p>
+        <p>Product ads, explainers, podcasts and gaming, each cut to its own brand. Captioned and mixed for phone speakers.</p>
       </div>
       <div class="work" id="workGrid"></div>
       <div class="work-foot"><span id="workHint">Hover to preview. Click to watch with sound.</span><span>Everything here is 9:16, built for Reels, TikTok and Shorts.</span></div>
@@ -709,15 +717,15 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
     <div class="wrap">
       <div class="sec-head rv"><div><span class="eyebrow">Questions</span><h2 style="margin-top:12px">Good to know</h2></div></div>
       <div class="faq">
-        <details><summary>What's the catch with the free video?<span class="pm" aria-hidden="true"></span></summary><p>Just your email and phone number, so I can build your HQ and send you the video. No card, no contract, and you keep the video whether or not you buy.</p></details>
-        <details><summary>Is there a watermark on the free video?<span class="pm" aria-hidden="true"></span></summary><p>No. It comes clean, no watermark and no copyright strings attached. Post it on every platform you use, or run it as an ad.</p></details>
-        <details><summary>What if I don't like it?<span class="pm" aria-hidden="true"></span></summary><p>Tell me what to change right in your HQ and I'll take another pass. If it's still not for you, you walk away owing nothing.</p></details>
-        <details><summary>How fast will I get it?<span class="pm" aria-hidden="true"></span></summary><p>Your free video lands in your HQ in about <span class="turn">3 days</span>. Pack videos follow the same pace, faster on Growth.</p></details>
-        <details><summary>Why give it away?<span class="pm" aria-hidden="true"></span></summary><p>Seeing your own content edited says more than any portfolio. Most people who try the HQ keep going because approvals are easy and they always know what's happening.</p></details>
-        <details><summary>What do I need to send?<span class="pm" aria-hidden="true"></span></summary><p>Raw clips or posts you already have, ideally vertical. A logo, colors or a video you like help too. No footage? Send product photos and I'll tell you what can be built.</p></details>
-        <details><summary>Do I own the videos?<span class="pm" aria-hidden="true"></span></summary><p>Yes. They're yours to post anywhere, including as ads.</p></details>
-        <details><summary>Do you edit long-form?<span class="pm" aria-hidden="true"></span></summary><p>Yes, quoted per project. Short-form is what the packs and the free video cover. Call or text to talk through a long-form edit.</p></details>
-        <details><summary>How do I pay?<span class="pm" aria-hidden="true"></span></summary><p>Only when you pick a pack. Billing will live in your HQ; until then, Jack sends a simple invoice.</p></details>
+        <details><summary>Is it really white-label?<span class="pm" aria-hidden="true"></span></summary><p>Yes. No Clearcut watermark, credits or contact with your clients unless you want it. You deliver the videos as your own.</p></details>
+        <details><summary>What's the catch with the free test edit?<span class="pm" aria-hidden="true"></span></summary><p>No catch. Send one client project and get one short-form edit back, no card and no contract. You keep the video whether or not you sign up.</p></details>
+        <details><summary>Can you match each client's style?<span class="pm" aria-hidden="true"></span></summary><p>Yes. Send brand guides, fonts, colors or a few videos they like, and every edit for that client follows them.</p></details>
+        <details><summary>How fast is turnaround?<span class="pm" aria-hidden="true"></span></summary><p>About <span class="turn">3 days</span> per video. Growth and monthly plans get priority when you're slammed.</p></details>
+        <details><summary>Do you edit long-form?<span class="pm" aria-hidden="true"></span></summary><p>Yes: full YouTube videos, podcasts and interviews, quoted per project or bundled into a monthly plan. Call or text to talk it through.</p></details>
+        <details><summary>How many videos can you handle?<span class="pm" aria-hidden="true"></span></summary><p>Packs cover one client at a time. For steady volume across several clients, we set a monthly number and a fixed rate so you can plan.</p></details>
+        <details><summary>What if a client wants changes?<span class="pm" aria-hidden="true"></span></summary><p>Every video includes a revision round. Mark the exact second in your HQ and say what to change.</p></details>
+        <details><summary>Who owns the videos?<span class="pm" aria-hidden="true"></span></summary><p>You and your client do. Post them anywhere, including as paid ads.</p></details>
+        <details><summary>How do I pay?<span class="pm" aria-hidden="true"></span></summary><p>Only when you pick a pack or a monthly plan. Jack sends a simple invoice to your agency.</p></details>
       </div>
     </div>
   </section>
@@ -725,41 +733,41 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
   <section class="closer">
     <div class="wrap">
       <span class="eyebrow"><span class="rec" aria-hidden="true"></span>Taking new clients</span>
-      <h2>Try it free. <span class="hl">Decide after.</span></h2>
-      <button class="btn" type="button" data-claim><span class="dot" aria-hidden="true"></span>Claim your free video</button>
+      <h2>Send one project. <span class="hl">Decide after.</span></h2>
+      <button class="btn" type="button" data-claim><span class="dot" aria-hidden="true"></span>Get a free test edit</button>
       <div class="call" id="callRow"></div>
       <a class="more-link" id="upworkLink" href="#" target="_blank" rel="noopener">Want to see more? Check out my long-form portfolio on Upwork <span aria-hidden="true">↗</span></a>
     </div>
   </section>
 </main>
 
-<footer><div class="wrap"><span id="footName"></span><span id="footTag">Fast edits. Fair prices. Always in touch.</span><span class="foot-loc">Based in the Austin, TX area. Editing for brands and creators everywhere.</span></div></footer>
+<footer><div class="wrap"><span id="footName"></span><span id="footTag">White-label edits. On deadline. Always in touch.</span><span class="foot-loc">Based in the Austin, TX area. Editing for agencies everywhere.</span></div></footer>
 
 <div class="dock" id="dock" aria-hidden="true">
-  <div class="row"><small><b style="color:var(--text)">First video free</b><br>Christmas deal: 50% off packs</small><button class="btn" type="button" data-claim tabindex="-1">Claim it</button></div>
+  <div class="row"><small><b style="color:var(--text)">First edit free</b><br>Christmas deal: 50% off packs</small><button class="btn" type="button" data-claim tabindex="-1">Get it</button></div>
 </div>
 
 <div class="scrim" id="scrim" hidden>
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
     <div class="grab" aria-hidden="true"></div>
     <div class="sheet-head">
-      <div><h3 id="sheetTitle">Claim your free video</h3><p>Two minutes. No card.</p></div>
+      <div><h3 id="sheetTitle">Get a free test edit</h3><p>Two minutes. No card.</p></div>
       <button class="x" type="button" id="closeSheet" aria-label="Close">✕</button>
     </div>
     <div id="claimBody">
-      <div class="whatyouget"><div>One short-form video edited from your content, no watermark</div><div>Your own HQ page to watch, approve and request changes</div><div>Free idea and research requests while you try it out</div></div>
+      <div class="whatyouget"><div>One short-form edit from a client project, white-label, no watermark</div><div>Your agency HQ to watch, approve and request changes</div><div>A straight answer on pricing for your volume</div></div>
       <form id="form" novalidate>
         <div class="fgrid">
           <div class="field"><label for="f-name">Your name <span class="req">*</span></label><input type="text" id="f-name" autocomplete="name" placeholder="Jordan Lee"><div class="err" hidden></div></div>
-          <div class="field"><label for="f-biz">Brand or business <span class="req">*</span></label><input type="text" id="f-biz" autocomplete="organization" placeholder="Riverside Coffee Co."><div class="err" hidden></div></div>
-          <div class="field"><label for="f-email">Email <span class="req">*</span></label><input type="email" id="f-email" autocomplete="email" placeholder="you@business.com"><div class="err" hidden></div></div>
+          <div class="field"><label for="f-biz">Agency name <span class="req">*</span></label><input type="text" id="f-biz" autocomplete="organization" placeholder="Northline Social"><div class="err" hidden></div></div>
+          <div class="field"><label for="f-email">Email <span class="req">*</span></label><input type="email" id="f-email" autocomplete="email" placeholder="you@agency.com"><div class="err" hidden></div></div>
           <div class="field"><label for="f-phone">Phone <span class="req">*</span></label><input type="tel" id="f-phone" autocomplete="tel" placeholder="(512) 555-0142"><div class="err" hidden></div></div>
-          <div class="field full"><label for="f-link">Where's your content? <span class="req">*</span></label><input type="text" id="f-link" placeholder="@handle, a website, or a Drive link to clips"><div class="err" hidden></div></div>
-          <div class="field full"><label for="f-note">What are you promoting? <span class="opt">(optional)</span></label><textarea id="f-note" placeholder="A product, an event, your channel…"></textarea></div>
-          <div class="field full"><span class="lbl" id="planLbl">After the free video, you're leaning toward <span class="opt">(optional)</span></span><div class="chips" role="radiogroup" aria-labelledby="planLbl" id="planChips"></div></div>
+          <div class="field full"><label for="f-link">Your website or a link to client footage <span class="req">*</span></label><input type="text" id="f-link" placeholder="agency.com, or a Drive link to raw clips"><div class="err" hidden></div></div>
+          <div class="field full"><label for="f-note">What do your clients need? <span class="opt">(optional)</span></label><textarea id="f-note" placeholder="Reels for 3 restaurant clients, a weekly podcast cut, YouTube edits…"></textarea></div>
+          <div class="field full"><span class="lbl" id="planLbl">After the test edit, you're leaning toward <span class="opt">(optional)</span></span><div class="chips" role="radiogroup" aria-labelledby="planLbl" id="planChips"></div></div>
         </div>
-        <div class="actions" style="grid-template-columns:minmax(0,1fr)"><button class="btn block" type="submit" id="sendBtn"><span class="dot" aria-hidden="true"></span>Claim my free video</button></div>
-        <p class="fine">By claiming, you're OK with Jack emailing or texting you about your video. No spam, ever.</p>
+        <div class="actions" style="grid-template-columns:minmax(0,1fr)"><button class="btn block" type="submit" id="sendBtn"><span class="dot" aria-hidden="true"></span>Send my request</button></div>
+        <p class="fine">By sending, you're OK with Jack emailing or texting you about your test edit. No spam, ever.</p>
         <div class="status" id="status" role="status"></div>
         <p class="callrow" id="sheetCall"></p>
       </form>
@@ -772,17 +780,17 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
     <button class="x" type="button" id="promoX" aria-label="Close">✕</button>
     <div class="promo-media" aria-hidden="true"><video src="work/hero.mp4" poster="work/hero.jpg" muted loop playsinline preload="none"></video></div>
     <div class="promo-body">
-      <span class="free-tag" style="justify-self:start"><b>FREE</b>For new clients</span>
-      <h2 id="promoTitle">Your first video is <span class="hl">on us.</span></h2>
-      <p>Send your clips. Get one short-form video edited and your own HQ to review it.</p>
+      <span class="free-tag" style="justify-self:start"><b>FREE</b>For agencies</span>
+      <h2 id="promoTitle">Your first edit is <span class="hl">on us.</span></h2>
+      <p>Send one client project. Get it back edited, white-label, in your own HQ.</p>
       <ul class="promo-checks">
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No payment</li>
         <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No contract</li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No watermark, yours to keep</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>White-label, no watermark</li>
       </ul>
-      <button class="btn block" type="button" id="promoGo"><span class="dot" aria-hidden="true"></span>Claim my free video</button>
+      <button class="btn block" type="button" id="promoGo"><span class="dot" aria-hidden="true"></span>Get my free test edit</button>
       <button class="promo-later" type="button" id="promoLater">Maybe later</button>
-      <p class="promo-bf">🎄 <b>Christmas deal:</b> packs are 50% off through Dec 25, after your free video.</p>
+      <p class="promo-bf">🎄 <b>Christmas deal:</b> packs are 50% off through Dec 25, after your test edit.</p>
     </div>
   </div>
 </div>
@@ -805,8 +813,9 @@ const SITE = {
   formEndpoint: "https://formspree.io/f/xqpqovky",
   turnaround: "3 days",
   plans: [
-    { id: "starter", name: "Starter", videos: 4, was: 200, price: 99, blurb: "For testing what works", points: ["4 short-form videos", "Hook, captions, music and SFX", "One revision round each", "Your own HQ for approvals"] },
-    { id: "growth", name: "Growth", videos: 8, was: 350, price: 179, featured: true, badge: "Most popular", blurb: "Two posts a week for a month", points: ["8 short-form videos", "Hook, captions, music and SFX", "One revision round each", "Your own HQ for approvals"], extras: ["Priority turnaround", "Trend research and video ideas"] }
+    { id: "starter", name: "Starter", videos: 4, was: 200, price: 99, blurb: "One client, one month to test", points: ["4 short-form videos", "Hook, captions, music and SFX", "One revision round each", "White-label, in your HQ"] },
+    { id: "growth", name: "Growth", videos: 8, was: 350, price: 179, featured: true, badge: "Most popular", blurb: "Two posts a week for a client", points: ["8 short-form videos", "Hook, captions, music and SFX", "One revision round each", "White-label, in your HQ"], extras: ["Priority turnaround", "Trend research and video ideas"] },
+    { id: "monthly", name: "Agency monthly", custom: true, blurb: "Steady volume across your clients", points: ["Short-form and long-form", "A set number of videos each month", "A fixed rate you can price around", "Priority slots and one HQ for every client"] }
   ],
   /* Desktop: 4 across, 8 tiles (the phone-only one is hidden). Phones: 3 across, all 9. Podcast intro stays last on both. */
   work: [
@@ -838,13 +847,46 @@ const prettyPhone = (p => "(" + p.slice(0, 3) + ") " + p.slice(3, 6) + "-" + p.s
 /* Brand + contact */
 $("#footName").textContent = "© " + new Date().getFullYear() + " " + SITE.agency + " · " + SITE.person + " · " + prettyPhone;
 $$(".turn").forEach(e => e.textContent = SITE.turnaround);
-const bfUnit = '<span class="em">🎄</span><b>Christmas deal</b><span class="em">🎁</span><b class="off">50% off</b><span class="em">🎄</span><b>Ends Dec 25</b><span class="em">🎁</span><b>First video free</b>';
+const bfUnit = '<span class="em">🎄</span><b>Christmas deal</b><span class="em">🎁</span><b class="off">50% off</b><span class="em">🎄</span><b>Ends Dec 25</b><span class="em">🎁</span><b>First edit free</b>';
 const bfHtml = bfUnit + bfUnit + bfUnit + bfUnit;
 $("#bfRun").innerHTML = bfHtml; $("#bfRun2").innerHTML = bfHtml;
 $("#callRow").innerHTML = '<span class="lbl">Rather talk first? Call or text Jack.</span><span class="num">' + esc(prettyPhone) + '</span><a class="btn ghost small" href="' + telHref + '">Call</a><a class="btn ghost small" href="' + smsHref + '">Text</a><button class="btn ghost small" type="button" data-copy="' + esc(prettyPhone) + '">Copy number</button>';
 $("#lfCall").innerHTML = 'Call or text <b style="color:var(--text);font-family:var(--f-mono)">' + esc(prettyPhone) + "</b>";
 $("#upworkLink").href = SITE.upwork;
 $("#sheetCall").innerHTML = "Questions first? Call or text Jack at <b>" + esc(prettyPhone) + "</b>.";
+
+/* Hero headline types itself out on first load */
+(function typeHeadline() {
+  const h = $("#heroH1"); if (!h) return;
+  if (reduce) return;
+  const chars = [];
+  (function wrap(node) {
+    Array.from(node.childNodes).forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(word => {
+          if (!word) return;
+          if (/^\s+$/.test(word)) { const sp = document.createElement("span"); sp.className = "ch"; sp.textContent = word; chars.push(sp); frag.appendChild(sp); return; }
+          const w = document.createElement("span"); w.style.whiteSpace = "nowrap";
+          for (const c of word) { const sp = document.createElement("span"); sp.className = "ch"; sp.textContent = c; chars.push(sp); w.appendChild(sp); }
+          frag.appendChild(w);
+        });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1) wrap(n);
+    });
+  })(h);
+  h.setAttribute("aria-hidden", "false");
+  let i = 0, prev = null;
+  const pauseAfter = new Set([chars.findIndex((c, k) => c.textContent === "." && k < chars.length - 1)]);
+  function step() {
+    if (prev) prev.classList.remove("cur");
+    if (i >= chars.length) { setTimeout(() => prev && prev.classList.remove("cur"), 1600); if (prev) prev.classList.add("cur"); return; }
+    const c = chars[i]; c.classList.add("in", "cur"); prev = c;
+    const t = pauseAfter.has(i) ? 420 : (c.textContent === " " ? 30 : 46 + Math.random() * 30);
+    i++; setTimeout(step, t);
+  }
+  setTimeout(step, 350);
+})();
 
 /* Hero montage: label, playhead and timecode follow the video */
 (function hero() {
@@ -916,14 +958,22 @@ SITE.work.forEach(w => $("#workGrid").appendChild(makeTile(w)));
   const box = $("#plans");
   SITE.plans.forEach(p => {
     const el = document.createElement("div");
-    el.className = "plan rv" + (p.featured ? " featured" : "");
+    el.className = "plan rv" + (p.featured ? " featured" : "") + (p.custom ? " custom" : "");
+    if (p.custom) {
+      el.innerHTML =
+        '<div><div class="name">' + esc(p.name) + '</div><div class="was note"><em>Short + long form</em></div><div class="price"><b class="custom-p">Custom</b><span>/ month</span></div><p class="from" style="margin-top:6px">Priced by volume</p>' +
+        '<p style="color:var(--muted);margin-top:8px">' + esc(p.blurb) + "</p></div>" +
+        "<ul>" + p.points.map(x => "<li>" + esc(x) + "</li>").join("") + "</ul>" +
+        '<button class="btn block ghost" type="button" data-claim data-plan="' + esc(p.id) + '">Start with a free test edit <span class="arrow" aria-hidden="true">→</span></button>';
+      box.appendChild(el); return;
+    }
     const each = (p.price / p.videos).toFixed(2).replace(/\.00$/, "");
     el.innerHTML =
       (p.badge ? '<span class="badge">' + esc(p.badge) + "</span>" : "") +
       '<div><div class="name">' + esc(p.name) + '</div><div class="was"><s>$' + esc(p.was) + "</s><em>Save $" + esc(p.was - p.price) + '</em></div><div class="price"><b>$' + esc(p.price) + "</b><span>/ " + esc(p.videos) + ' videos</span></div><p class="from" style="margin-top:6px">$' + each + ' per video</p>' +
       '<p style="color:var(--muted);margin-top:8px">' + esc(p.blurb) + "</p></div>" +
       "<ul>" + p.points.map(x => "<li>" + esc(x) + "</li>").join("") + (p.extras || []).map(x => '<li class="extra">' + esc(x) + "</li>").join("") + "</ul>" +
-      '<button class="btn block' + (p.featured ? "" : " ghost") + '" type="button" data-claim data-plan="' + esc(p.id) + '">Start with a free video <span class="arrow" aria-hidden="true">→</span></button>';
+      '<button class="btn block' + (p.featured ? "" : " ghost") + '" type="button" data-claim data-plan="' + esc(p.id) + '">Start with a free test edit <span class="arrow" aria-hidden="true">→</span></button>';
     box.appendChild(el);
   });
 })();
@@ -948,16 +998,16 @@ async function copyText(text, btn) {
 document.addEventListener("click", e => { const b = e.target.closest("[data-copy]"); if (b) copyText(b.dataset.copy, b); });
 
 /* Claim sheet */
-const CHOICES = [{ id: "free", label: "Decide after my free video" }, ...SITE.plans.map(p => ({ id: p.id, label: p.name, sub: p.videos + " videos · $" + p.price }))];
+const CHOICES = [{ id: "free", label: "Decide after the test edit" }, ...SITE.plans.map(p => ({ id: p.id, label: p.name, sub: p.custom ? "custom rate" : p.videos + " videos · $" + p.price }))];
 $("#planChips").innerHTML = CHOICES.map((c, i) => '<label class="chip"><input type="radio" name="plan" id="plan-' + c.id + '" value="' + c.id + '"' + (i === 0 ? " checked" : "") + '><span>' + esc(c.label) + (c.sub ? " <em>" + esc(c.sub) + "</em>" : "") + "</span></label>").join("");
 const scrim = $("#scrim");
 let lastFocus = null;
 const FIELDS = [
   ["f-name", v => v.trim().length > 1, "Add your name."],
-  ["f-biz", v => v.trim().length > 1, "Add your brand or business name."],
+  ["f-biz", v => v.trim().length > 1, "Add your agency name."],
   ["f-email", v => /^\S+@\S+\.\S+$/.test(v.trim()), "Add an email I can send your HQ link to."],
   ["f-phone", v => v.replace(/\D/g, "").length >= 10, "Add a phone number with area code."],
-  ["f-link", v => v.trim().length > 2, "Add a handle or link so I can see your content."]
+  ["f-link", v => v.trim().length > 2, "Add your website or a link to the footage."]
 ];
 function check(id) {
   const [, ok, msg] = FIELDS.find(f => f[0] === id);
@@ -970,7 +1020,7 @@ function data() {
   return { name: $("#f-name").value.trim(), business: $("#f-biz").value.trim(), email: $("#f-email").value.trim(), phone: $("#f-phone").value.trim(), content: $("#f-link").value.trim(), promoting: $("#f-note").value.trim(), interest: c.label };
 }
 function asText(d) {
-  return "Free video claim\n\nName: " + d.name + "\nBusiness: " + d.business + "\nEmail: " + d.email + "\nPhone: " + d.phone + "\nContent: " + d.content + (d.promoting ? "\nPromoting: " + d.promoting : "") + "\nLeaning toward: " + d.interest;
+  return "Agency test edit request\n\nName: " + d.name + "\nAgency: " + d.business + "\nEmail: " + d.email + "\nPhone: " + d.phone + "\nContent: " + d.content + (d.promoting ? "\nPromoting: " + d.promoting : "") + "\nLeaning toward: " + d.interest;
 }
 function openSheet(plan) {
   lastFocus = document.activeElement;
@@ -1001,7 +1051,7 @@ document.addEventListener("keydown", e => {
 function doneView(sentDirect, d) {
   const first = esc(d.name.split(" ")[0]);
   $("#claimBody").innerHTML = sentDirect
-    ? '<div class="done-view"><span class="seal"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>You\'re in, ' + first + '.</h3><p style="color:var(--muted)">Here\'s what happens next:</p><ol><li><b>Jack texts you</b> within a few hours to say hi and confirm your clips.</li><li><b>Your HQ goes live</b> with your free video inside in about ' + esc(SITE.turnaround) + '.</li><li><b>You approve or tweak</b> right from your phone.</li></ol><button class="btn ghost" type="button" id="doneClose">Back to the site</button></div>'
+    ? '<div class="done-view"><span class="seal"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>You\'re in, ' + first + '.</h3><p style="color:var(--muted)">Here\'s what happens next:</p><ol><li><b>Jack texts you</b> within a few hours to talk through the test project.</li><li><b>Your HQ goes live</b> with the edit inside in about ' + esc(SITE.turnaround) + '.</li><li><b>You approve or tweak,</b> then hand it to your client.</li></ol><button class="btn ghost" type="button" id="doneClose">Back to the site</button></div>'
     : '<div class="done-view"><span class="seal"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg></span><h3>One last tap, ' + first + '.</h3><p style="color:var(--muted)">Your email app should have opened with your claim filled in. Hit send and you\'re in. If it didn\'t open, copy your details and text them to <b style="color:var(--text)">' + esc(prettyPhone) + '</b> or email <b style="color:var(--text)">' + esc(SITE.email) + '</b>.</p><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn" type="button" id="copyClaim">Copy my details</button><button class="btn ghost" type="button" id="doneClose">Back to the site</button></div></div>';
   const c = $("#copyClaim"); if (c) c.addEventListener("click", () => copyText(asText(d), c));
   $("#doneClose").addEventListener("click", closeSheet);
@@ -1015,16 +1065,16 @@ $("#form").addEventListener("submit", async e => {
   if (SITE.formEndpoint) {
     btn.disabled = true; btn.lastChild.textContent = "Sending…";
     try {
-      const r = await fetch(SITE.formEndpoint, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(Object.assign({ _subject: "Free video claim: " + d.name + (d.business ? " (" + d.business + ")" : "") }, d)) });
+      const r = await fetch(SITE.formEndpoint, { method: "POST", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(Object.assign({ _subject: "Agency test edit: " + d.name + (d.business ? " (" + d.business + ")" : "") }, d)) });
       if (!r.ok) throw new Error(r.status);
-      try{gtag('event','generate_lead',{form:'free_video',choice:d.interest});}catch(e){} doneView(true, d); return;
+      try{gtag('event','generate_lead',{form:'agency_test_edit',choice:d.interest});}catch(e){} doneView(true, d); return;
     } catch (err) {
-      btn.disabled = false; btn.lastChild.textContent = "Claim my free video";
+      btn.disabled = false; btn.lastChild.textContent = "Send my request";
       $("#status").textContent = "That didn't go through. Check your connection and try again, or text " + prettyPhone + ".";
       return;
     }
   }
-  const url = "mailto:" + SITE.email + "?subject=" + encodeURIComponent("Free video claim: " + d.business) + "&body=" + encodeURIComponent(asText(d));
+  const url = "mailto:" + SITE.email + "?subject=" + encodeURIComponent("Agency test edit: " + d.business) + "&body=" + encodeURIComponent(asText(d));
   const a = document.createElement("a"); a.href = url; document.body.appendChild(a); a.click(); a.remove();
   doneView(false, d);
 });
@@ -1072,7 +1122,7 @@ function closePromo() {
     requestAnimationFrame(() => p.classList.add("open"));
     if (!reduce) $("video", p).play().catch(() => {});
     $("#promoGo").focus({ preventScroll: true });
-  }, 1200);
+  }, 5200);
   $("#promoX").addEventListener("click", closePromo);
   $("#promoLater").addEventListener("click", closePromo);
   $("#promo").addEventListener("click", e => { if (e.target.id === "promo") closePromo(); });
