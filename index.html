@@ -594,7 +594,7 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
 </style>
 </head>
 <body>
-<a class="bf" href="#pricing" aria-label="Christmas deal: 50% off packs through December 25. First video free. Go to pricing."><span class="bf-edge top" aria-hidden="true"></span><span class="bf-edge bot" aria-hidden="true"></span><span class="bf-glow" aria-hidden="true"></span>
+<a class="bf" href="#pricing" aria-label="New Year deal: 50% off packs through January 1. First video free. Go to pricing."><span class="bf-edge top" aria-hidden="true"></span><span class="bf-edge bot" aria-hidden="true"></span><span class="bf-glow" aria-hidden="true"></span>
   <div class="track-x" aria-hidden="true">
     <div class="run" id="bfRun"></div><div class="run" id="bfRun2"></div>
   </div>
@@ -680,7 +680,7 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
         <div><span class="eyebrow">Pricing</span><h2 style="margin-top:12px">Simple pricing</h2></div>
         <p>Start with a free test edit. Then pick a pack per client, or set a monthly volume across clients. No contracts, no hourly billing.</p>
       </div>
-      <span class="bf-note"><b>🎄 CHRISTMAS DEAL</b>50% off both packs through Dec 25</span>
+      <span class="bf-note"><b>🎆 NEW YEAR DEAL</b>50% off both packs through Jan 1</span>
       <div class="offer" style="margin:0 0 20px">
         <p><b>Step one is free.</b> Send one client project. We edit it and set up your HQ. Keep the video either way.</p>
         <button class="btn small" type="button" data-claim data-plan="free">Get a free test edit <span class="arrow" aria-hidden="true">→</span></button>
@@ -744,7 +744,7 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
 <footer><div class="wrap"><span id="footName"></span><span id="footTag">White-label edits. On deadline. Always in touch.</span><span class="foot-loc">Based in the Austin, TX area. Editing for agencies everywhere.</span></div></footer>
 
 <div class="dock" id="dock" aria-hidden="true">
-  <div class="row"><small><b style="color:var(--text)">First edit free</b><br>Christmas deal: 50% off packs</small><button class="btn" type="button" data-claim tabindex="-1">Get it</button></div>
+  <div class="row"><small><b style="color:var(--text)">First edit free</b><br>New Year deal: 50% off packs</small><button class="btn" type="button" data-claim tabindex="-1">Get it</button></div>
 </div>
 
 <div class="scrim" id="scrim" hidden>
@@ -790,7 +790,7 @@ input[type=email], input[type=tel] { width: 100%; background: var(--ink); color:
       </ul>
       <button class="btn block" type="button" id="promoGo"><span class="dot" aria-hidden="true"></span>Get my free test edit</button>
       <button class="promo-later" type="button" id="promoLater">Maybe later</button>
-      <p class="promo-bf">🎄 <b>Christmas deal:</b> packs are 50% off through Dec 25, after your test edit.</p>
+      <p class="promo-bf">🎆 <b>New Year deal:</b> packs are 50% off through Jan 1, after your test edit.</p>
     </div>
   </div>
 </div>
@@ -847,7 +847,7 @@ const prettyPhone = (p => "(" + p.slice(0, 3) + ") " + p.slice(3, 6) + "-" + p.s
 /* Brand + contact */
 $("#footName").textContent = "© " + new Date().getFullYear() + " " + SITE.agency + " · " + SITE.person + " · " + prettyPhone;
 $$(".turn").forEach(e => e.textContent = SITE.turnaround);
-const bfUnit = '<span class="em">🎄</span><b>Christmas deal</b><span class="em">🎁</span><b class="off">50% off</b><span class="em">🎄</span><b>Ends Dec 25</b><span class="em">🎁</span><b>First edit free</b>';
+const bfUnit = '<span class="em">🎆</span><b>New Year deal</b><span class="em">🥂</span><b class="off">50% off</b><span class="em">🎆</span><b>Ends Jan 1</b><span class="em">🥂</span><b>First edit free</b>';
 const bfHtml = bfUnit + bfUnit + bfUnit + bfUnit;
 $("#bfRun").innerHTML = bfHtml; $("#bfRun2").innerHTML = bfHtml;
 $("#callRow").innerHTML = '<span class="lbl">Rather talk first? Call or text Jack.</span><span class="num">' + esc(prettyPhone) + '</span><a class="btn ghost small" href="' + telHref + '">Call</a><a class="btn ghost small" href="' + smsHref + '">Text</a><button class="btn ghost small" type="button" data-copy="' + esc(prettyPhone) + '">Copy number</button>';
